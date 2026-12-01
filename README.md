@@ -1,10 +1,10 @@
 <div align="center">
 
-![Ship 42 Tower Catch. A one-take 3D reconstruction of Flight 15 at Starbase Pad 2](docs/assets/readme/tower-catch-cover.png)
+![Ship 42 塔臂接船。星舰第 15 次试飞在 Starbase Pad 2 的一镜到底三维重建](docs/assets/readme/zh-CN/tower-catch-cover.png)
 
-<a href="https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest/download/Ship42-Pad2-refined.glb"><img src="docs/assets/readme/download.png" alt="Download GLB · 35.9 MB · CC BY 4.0" width="260"></a>
-<a href="https://x.com/AYJ1813835/status/2127681112331911260"><img src="docs/assets/readme/watch.png" alt="Watch the 17-second one-take reconstruction" width="260"></a>
-<a href="#open-in-blender"><img src="docs/assets/readme/open.png" alt="Open in Blender · import and inspect the geometry" width="260"></a>
+<a href="https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest/download/Ship42-Pad2-refined.glb"><img src="docs/assets/readme/zh-CN/download.png" alt="下载 GLB · 35.9 MB · CC BY 4.0" width="260"></a>
+<a href="https://x.com/AYJ1813835/status/2127681112331911260"><img src="docs/assets/readme/zh-CN/watch.png" alt="观看 17 秒一镜到底短片" width="260"></a>
+<a href="#在-blender-中打开"><img src="docs/assets/readme/zh-CN/open.png" alt="在 Blender 中打开模型 · 查看导入步骤" width="260"></a>
 
 ![CC BY 4.0](https://img.shields.io/badge/CC_BY_4.0-e8a54b?style=for-the-badge)
 ![glTF 2.0](https://img.shields.io/badge/glTF_2.0-4a8fd8?style=for-the-badge)
@@ -12,95 +12,95 @@
 ![Blender](https://img.shields.io/badge/Blender-e87d0d?style=for-the-badge&logo=blender&logoColor=white)
 ![Hi3D](https://img.shields.io/badge/Hi3D-7e5cc0?style=for-the-badge)
 
-**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
+[English](README.en.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-<sub>[Release notes](https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest) · [License](#license-and-credit)</sub>
+<sub>[版本说明](https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest) · [许可与署名](#许可与署名)</sub>
 
 </div>
 
-> **Ship 42's Flight 15 tower catch, rebuilt in one continuous shot.**
+> **一镜到底，还原 Ship 42 被塔臂接住的过程。**
 >
-> Follow the ship through final approach, engine shutdown, and capture at Starbase Pad 2. The companion GLB holds the scene at the catch pose so you can look around it in Blender.
+> 镜头从进场跟到发动机熄火，再随船体降到 Starbase Pad 2 的双臂之间。随片公开的 GLB 模型定格在接住的一刻，可以在 Blender 里换个角度看塔臂、船体和发射台的位置关系。
 
 <p align="center"><img src="docs/assets/readme/divider.png" width="360" alt=""></p>
 
-## At a glance
+## 一眼看懂
 
 <table>
-<tr><td nowrap>🎬 <b>Film</b></td><td>17 seconds, one continuous take (<a href="https://x.com/AYJ1813835/status/2127681112331911260">watch on X</a>)</td></tr>
-<tr><td nowrap>📦 <b>Model</b></td><td>glTF 2.0 binary (<code>.glb</code>), <b>35.9 MB</b>, exported from Blender</td></tr>
-<tr><td nowrap>🧱 <b>Geometry</b></td><td>About <b>786 k triangles</b> in 341 meshes, with 46 materials</td></tr>
-<tr><td nowrap>🧍 <b>Pose</b></td><td>Static, frozen at the moment of the catch. No animation, no embedded textures</td></tr>
-<tr><td nowrap>🪪 <b>License</b></td><td><a href="#license-and-credit">CC BY 4.0</a>. Share and adapt, even commercially, with credit</td></tr>
-<tr><td nowrap>🛠️ <b>Tools</b></td><td>Hi3D for the first model, Blender for refinement, animation, lighting, and render</td></tr>
+<tr><td nowrap>🎬 <b>短片</b></td><td>17 秒，一镜到底（<a href="https://x.com/AYJ1813835/status/2127681112331911260">在 X 上观看</a>）</td></tr>
+<tr><td nowrap>📦 <b>模型</b></td><td>glTF 2.0 二进制（<code>.glb</code>），<b>35.9 MB</b>，从 Blender 导出</td></tr>
+<tr><td nowrap>🧱 <b>几何</b></td><td>约 <b>78.6 万个三角面</b>，341 个网格，46 种材质</td></tr>
+<tr><td nowrap>🧍 <b>姿态</b></td><td>静态，定格在接住的一刻。没有动画，没有内嵌贴图</td></tr>
+<tr><td nowrap>🪪 <b>许可</b></td><td><a href="#许可与署名">CC BY 4.0</a>，可分享、改作和商用，需署名</td></tr>
+<tr><td nowrap>🛠️ <b>工具</b></td><td>Hi3D 生成初模，Blender 细化、做动画、打光并渲染</td></tr>
 </table>
 
 <p align="center"><img src="docs/assets/readme/divider.png" width="360" alt=""></p>
 
-## From render to model
+## 从成片到白模
 
 <div align="center">
-<a href="https://x.com/AYJ1813835/status/2127681112331911260"><img src="docs/assets/readme/final-render.webp" alt="The final shot. Ship 42 held by the catch arms in the Blender render." width="405"></a>
-<a href="docs/assets/catch-arm-geometry.webp"><img src="docs/assets/readme/clay-model.webp" alt="The clay view. Tower, catch arms, and ship geometry with simplified materials." width="405"></a>
+<a href="https://x.com/AYJ1813835/status/2127681112331911260"><img src="docs/assets/readme/zh-CN/final-render.webp" alt="成片镜头。Blender 渲染中，塔臂接住 Ship 42。" width="405"></a>
+<a href="docs/assets/catch-arm-geometry.webp"><img src="docs/assets/readme/zh-CN/clay-model.webp" alt="白模视图。保留船体、塔架和双臂的几何结构，简化表面材质。" width="405"></a>
 </div>
 
-The clay view makes it easier to see where the arms meet the ship. The launch deck view below shows the central opening and the armored slopes of the flame trench.
+白模让双臂与船体的接触区域更容易辨认。从上方看发射台，可以看到中央开口和两侧倾斜的装甲导流槽壁。
 
 <div align="center">
-<a href="docs/assets/pad2-launch-deck.webp"><img src="docs/assets/readme/launch-deck.webp" alt="Below the tower. Pad 2 launch deck and armored flame trench, viewed from above." width="815"></a>
+<a href="docs/assets/pad2-launch-deck.webp"><img src="docs/assets/readme/zh-CN/launch-deck.webp" alt="从斜上方看 Pad 2 发射台中央的开口和下方的装甲导流槽。" width="815"></a>
 </div>
 
 <p align="center"><img src="docs/assets/readme/divider.png" width="360" alt=""></p>
 
-## Open in Blender
+## 在 Blender 中打开
 
-1. **[Download Ship42-Pad2-refined.glb](https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest/download/Ship42-Pad2-refined.glb)**.
-2. In Blender, choose **File → Import → glTF 2.0 (.glb/.gltf)**.
-3. Use the Outliner to inspect or edit the ship, both catch arms and their carriage, the tower, the launch deck, and the flame trench.
+1. **[下载 Ship42-Pad2-refined.glb](https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest/download/Ship42-Pad2-refined.glb)**。
+2. 在 Blender 中选择 **文件 → 导入 → glTF 2.0（.glb/.gltf）**，选中该文件。
+3. 在大纲视图里选取船体、双臂和滑架、塔架、发射台或导流槽，即可分别查看和编辑。
 
-### What you will find in the Outliner
+### 大纲视图里有什么
 
-| Top-level group | Contents |
+| 顶层分组 | 内容 |
 |:--|:--|
-| `catch_arms` | The left and right catch arms: main trusses, catch tracks, walk plates, handrails, carriage assemblies, and the contact shoes |
-| `CTRL \| Ship 42 flight transform` → `starship` | Ship 42: stainless skin, hinged flaps with tiles, hull markings, and catch pads |
-| `launch_tower` | The tower: corner uprights, carriage rails, cap deck, crown machinery housing, and deck handrails |
-| `Pad 2 \| …` (8 groups) | The launch deck with its through opening, trench walls and table piers, armored trench cheeks, twin exits and center diverter, hold-down housings, utility runs, and edge caps |
+| `catch_arms` | 左右两条塔臂：主桁架、接船轨道、走道板、扶手、滑架组件和接触靴 |
+| `CTRL \| Ship 42 flight transform` → `starship` | Ship 42 船体：不锈钢外壳、带隔热瓦的铰接翼片、船体标记和接船垫 |
+| `launch_tower` | 塔架：角立柱、滑架导轨、顶层平台、顶部机械舱和平台扶手 |
+| `Pad 2 \| …` (共 8 组) | 带贯通开口的发射台、导流槽壁和台座立柱、装甲导流槽侧壁、双出口与中央分流锥、压紧座、管线和边缘盖板 |
 
 > [!NOTE]
-> The geometry was reconstructed from visual references, with dimensions estimated from imagery. It is a faithful look at the scene, not an engineering drawing.
+> 几何依据参考画面重建，尺寸与比例为估算。它是对场景的如实还原，不是工程图纸。
 
 <p align="center"><img src="docs/assets/readme/divider.png" width="360" alt=""></p>
 
-## How it was made
+## 制作过程
 
-**Created with Hi3D.** The initial model and draft render were made from reference images in Hi3D. Mesh refinement, animation, lighting, and final rendering were done in Blender. This is an independent reconstruction. [Original SpaceX tower-camera footage](https://x.com/SpaceX/status/2122814338893332591)
+**Created with Hi3D。** 初模和初稿渲染用参考图在 Hi3D 中完成。随后在 Blender 中细化网格、制作动画和灯光，并完成最终渲染。短片为独立三维重建。[观看 SpaceX 塔顶相机实拍](https://x.com/SpaceX/status/2122814338893332591)
 
-| Step | What happened |
+| 步骤 | 做了什么 |
 |:-:|:--|
-| **1** | Reference images go into Hi3D, which produces the initial model and a draft render |
-| **2** | In Blender, the meshes are refined: tower, catch arms, ship, launch deck, and flame trench |
-| **3** | The one-take camera move, lighting, and final render are built in Blender |
-| **4** | The scene is exported at the catch pose as a glTF 2.0 binary |
+| **1** | 参考图交给 Hi3D，得到初模和初稿渲染 |
+| **2** | 在 Blender 中细化网格：塔架、塔臂、船体、发射台和导流槽 |
+| **3** | 在 Blender 中制作一镜到底的运镜、灯光和最终渲染 |
+| **4** | 把场景定格在接住的一刻，导出为 glTF 2.0 二进制 |
 
 <p align="center"><img src="docs/assets/readme/divider.png" width="360" alt=""></p>
 
-## License and credit
+## 许可与署名
 
-The original reconstruction geometry and materials are available under **CC BY 4.0**. You can share and adapt them, including commercially, with credit to **Jay1023CN**, a link to the project and license, and a note describing any changes. [License text](LICENSE)
+发布文件中的原创几何和材质采用 **CC BY 4.0**，可分享、改作和商用。再分发时请注明作者 **Jay1023CN**，附项目和许可证链接，并标明是否做过修改。[许可证全文](LICENSE)
 
-Copy-ready credit line:
+可直接复制的署名：
 
 ```text
-Ship 42 / Pad 2 Reconstruction by Jay1023CN (https://github.com/Jay1023CN/ship42-pad2-reconstruction), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Created with Hi3D. Changes: <describe yours, or "none">.
+Ship 42 / Pad 2 Reconstruction by Jay1023CN (https://github.com/Jay1023CN/ship42-pad2-reconstruction), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Created with Hi3D. 修改说明：<写明你的改动，或"无">。
 ```
 
-Third-party names, markings, reference photos, footage, and audio are outside the scope of this license.
+许可范围限于本项目的原创模型几何和材质。第三方名称、标志、参考照片、实拍和音频各自适用原有权利条款。
 
 <div align="center">
 
-**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
+[English](README.en.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-<sub>Ship 42 / Pad 2 Reconstruction by Jay1023CN · [Project](https://github.com/Jay1023CN/ship42-pad2-reconstruction) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Created with Hi3D</sub>
+<sub>Ship 42 / Pad 2 三维重建 · 作者 Jay1023CN · [项目主页](https://github.com/Jay1023CN/ship42-pad2-reconstruction) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Created with Hi3D</sub>
 
 </div>
