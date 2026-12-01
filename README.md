@@ -6,7 +6,7 @@
 <a href="https://x.com/AYJ1813835/status/2127681112331911260"><img src="docs/assets/readme/watch.png" alt="Watch the 17-second one-take reconstruction" width="260"></a>
 <a href="#open-in-blender"><img src="docs/assets/readme/open.png" alt="Open in Blender · import and inspect the geometry" width="260"></a>
 
-[Release notes](https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest) · [License](#license-and-credit) · [中文简介](#中文简介)
+[简体中文](README.zh-CN.md) · [Release notes](https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest) · [License](#license-and-credit)
 
 </div>
 
@@ -53,6 +53,4 @@ Third-party names, markings, reference photos, footage, and audio are outside th
 
 ## 中文简介
 
-这是一部用连续镜头重建 Ship 42 在 Starbase Pad 2 被塔臂接住的三维短片。初模和初稿渲染由 Hi3D 完成，细化、动画、灯光和最终渲染在 Blender 中完成。[观看短片](https://x.com/AYJ1813835/status/2127681112331911260)
-
-下载后可在 Blender 中导入接船姿态的静态模型，包含船体、双臂、滑架、塔架、发射台和导流槽。转载或改作请署名 **Jay1023CN**，[附上 CC BY 4.0 许可](LICENSE)，并标明修改。[下载 GLB](https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest/download/Ship42-Pad2-refined.glb)
+[阅读完整中文版](README.zh-CN.md)
