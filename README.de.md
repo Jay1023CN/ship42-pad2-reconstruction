@@ -12,7 +12,7 @@
 ![Blender](https://img.shields.io/badge/Blender-e87d0d?style=for-the-badge&logo=blender&logoColor=white)
 ![Hi3D](https://img.shields.io/badge/Hi3D-7e5cc0?style=for-the-badge)
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
+[简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
 <sub>[Versionshinweise](https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest) · [Lizenz](#lizenz-und-namensnennung)</sub>
 
@@ -99,7 +99,7 @@ Namen, Markierungen, Referenzfotos, Filmmaterial und Audio Dritter fallen nicht 
 
 <div align="center">
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
+[简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
 <sub>Ship 42 / Pad 2 Reconstruction von Jay1023CN · [Projekt](https://github.com/Jay1023CN/ship42-pad2-reconstruction) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Created with Hi3D</sub>
 
