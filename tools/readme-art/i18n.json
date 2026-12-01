@@ -1,0 +1,62 @@
+{
+  "zh-TW": {
+    "font": "Noto Sans TC",
+    "cover": {"eyebrow": "星艦第 15 次試飛  /  PAD 2", "line": "塔臂接船", "sub": "一鏡到底的三維重建"},
+    "download": ["下載 GLB", "35.9 MB · CC BY 4.0"],
+    "watch": ["觀看短片", "17 秒一鏡到底"],
+    "open": ["在 Blender 中開啟", "了解模型匯入步驟"],
+    "final-render": ["成片鏡頭", "塔臂接住 Ship 42"],
+    "clay-model": ["白模視圖", "看清塔架、雙臂和船體的結構"],
+    "launch-deck": ["塔架下方", "Pad 2 發射台與裝甲導流槽"]
+  },
+  "ja": {
+    "font": "Noto Sans JP",
+    "cover": {"eyebrow": "スターシップ第15回飛行  /  PAD 2", "line": "タワーキャッチ", "sub": "ワンカットで再現する3Dリコンストラクション"},
+    "download": ["GLBをダウンロード", "35.9 MB · CC BY 4.0"],
+    "watch": ["映像を見る", "ワンカット · 17秒"],
+    "open": ["Blenderで開く", "読み込み手順を見る"],
+    "final-render": ["完成ショット", "キャッチアームに掴まれたShip 42"],
+    "clay-model": ["クレイビュー", "タワー、アーム、船体の形状"],
+    "launch-deck": ["タワーの足元", "Pad 2の発射台と装甲付きフレームトレンチ"]
+  },
+  "ko": {
+    "font": "Noto Sans KR",
+    "cover": {"eyebrow": "스타십 15차 비행  /  PAD 2", "line": "타워 캐치", "sub": "원테이크 3D 재구성"},
+    "download": ["GLB 다운로드", "35.9 MB · CC BY 4.0"],
+    "watch": ["영상 보기", "원테이크 · 17초"],
+    "open": ["Blender에서 열기", "가져오기 방법 보기"],
+    "final-render": ["최종 장면", "캐치 암에 안긴 Ship 42"],
+    "clay-model": ["클레이 뷰", "타워, 암, 선체의 형상"],
+    "launch-deck": ["타워 아래", "Pad 2 발사대와 장갑 화염 도랑"]
+  },
+  "es": {
+    "font": "Inter",
+    "cover": {"eyebrow": "STARBASE PAD 2  /  VUELO 15", "line": "CAPTURA EN LA TORRE", "sub": "Reconstrucción 3D en un solo plano"},
+    "download": ["Descargar GLB", "35.9 MB · CC BY 4.0"],
+    "watch": ["Ver el corto", "Un solo plano · 17 segundos"],
+    "open": ["Abrir en Blender", "Importar e inspeccionar"],
+    "final-render": ["El plano final", "Ship 42 sujeto por los brazos"],
+    "clay-model": ["Vista en arcilla", "Torre, brazos y geometría de la nave"],
+    "launch-deck": ["Bajo la torre", "Plataforma de lanzamiento Pad 2 y trinchera de llamas blindada"]
+  },
+  "fr": {
+    "font": "Inter",
+    "cover": {"eyebrow": "STARBASE PAD 2  /  VOL 15", "line": "CAPTURE PAR LA TOUR", "sub": "Reconstruction 3D en plan-séquence"},
+    "download": ["Télécharger le GLB", "35.9 MB · CC BY 4.0"],
+    "watch": ["Voir le film", "Un seul plan · 17 secondes"],
+    "open": ["Ouvrir dans Blender", "Importer et inspecter"],
+    "final-render": ["Le plan final", "Ship 42 saisi par les bras"],
+    "clay-model": ["La vue en argile", "Tour, bras et géométrie du vaisseau"],
+    "launch-deck": ["Sous la tour", "Aire de lancement Pad 2 et tranchée de flammes blindée"]
+  },
+  "de": {
+    "font": "Inter",
+    "cover": {"eyebrow": "STARBASE PAD 2  /  FLUG 15", "line": "TURMFANG", "sub": "3D-Rekonstruktion in einer Einstellung"},
+    "download": ["GLB herunterladen", "35.9 MB · CC BY 4.0"],
+    "watch": ["Film ansehen", "Eine Einstellung · 17 Sekunden"],
+    "open": ["In Blender öffnen", "Importieren und prüfen"],
+    "final-render": ["Die finale Einstellung", "Ship 42 in den Fangarmen"],
+    "clay-model": ["Die Clay-Ansicht", "Turm, Arme und Schiffsgeometrie"],
+    "launch-deck": ["Unter dem Turm", "Pad-2-Startdeck und gepanzerter Flammengraben"]
+  }
+}
