@@ -6,11 +6,11 @@
 <a href="https://x.com/AYJ1813835/status/2127681112331911260"><img src="docs/assets/readme/fr/watch.png" alt="Voir le film de 17 secondes en un seul plan" width="260"></a>
 <a href="#ouvrir-dans-blender"><img src="docs/assets/readme/fr/open.png" alt="Ouvrir dans Blender · importer et inspecter la géométrie" width="260"></a>
 
-![CC BY 4.0](https://img.shields.io/badge/CC_BY_4.0-e8a54b?style=for-the-badge)
-![glTF 2.0](https://img.shields.io/badge/glTF_2.0-4a8fd8?style=for-the-badge)
-![35.9 MB](https://img.shields.io/badge/35.9_MB-2b3a4a?style=for-the-badge)
-![Blender](https://img.shields.io/badge/Blender-e87d0d?style=for-the-badge&logo=blender&logoColor=white)
-![Hi3D](https://img.shields.io/badge/Hi3D-7e5cc0?style=for-the-badge)
+<img src="docs/assets/readme/badges/cc-by-4.0.png" alt="CC BY 4.0" width="90" height="28">
+<img src="docs/assets/readme/badges/gltf-2.0.png" alt="glTF 2.0" width="83" height="28">
+<img src="docs/assets/readme/badges/size-35.9mb.png" alt="35.9 MB" width="78" height="28">
+<img src="docs/assets/readme/badges/blender.png" alt="Blender" width="105" height="28">
+<img src="docs/assets/readme/badges/hi3d.png" alt="Hi3D" width="58" height="28">
 
 [English](README.en.md) · [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
