@@ -1,6 +1,6 @@
 <div align="center">
 
-![Ship 42 Turmfang. Eine 3D-Rekonstruktion von Flug 15 in Starbase Pad 2 in einer einzigen Einstellung](docs/assets/readme/de/tower-catch-cover.png)
+<img src="docs/assets/readme/banner.svg" width="100%" alt="Ship 42 Turmfang. Eine 3D-Rekonstruktion von Flug 15 in Starbase Pad 2 in einer einzigen Einstellung">
 
 <a href="https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest/download/Ship42-Pad2-refined.glb"><img src="docs/assets/readme/de/download.png" alt="GLB herunterladen · 35.9 MB · CC BY 4.0" width="260"></a>
 <a href="https://x.com/AYJ1813835/status/2127681112331911260"><img src="docs/assets/readme/de/watch.png" alt="Den 17-sekündigen Film in einer Einstellung ansehen" width="260"></a>

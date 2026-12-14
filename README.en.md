@@ -1,6 +1,6 @@
 <div align="center">
 
-![Ship 42 Tower Catch. A one-take 3D reconstruction of Flight 15 at Starbase Pad 2](docs/assets/readme/tower-catch-cover.png)
+<img src="docs/assets/readme/banner.svg" width="100%" alt="Ship 42 Tower Catch. A one-take 3D reconstruction of Flight 15 at Starbase Pad 2">
 
 <a href="https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest/download/Ship42-Pad2-refined.glb"><img src="docs/assets/readme/download.png" alt="Download GLB · 35.9 MB · CC BY 4.0" width="260"></a>
 <a href="https://x.com/AYJ1813835/status/2127681112331911260"><img src="docs/assets/readme/watch.png" alt="Watch the 17-second one-take reconstruction" width="260"></a>

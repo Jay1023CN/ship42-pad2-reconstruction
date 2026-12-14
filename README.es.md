@@ -1,6 +1,6 @@
 <div align="center">
 
-![Ship 42, captura en la torre. Reconstrucción 3D en un solo plano del vuelo 15 en Starbase Pad 2](docs/assets/readme/es/tower-catch-cover.png)
+<img src="docs/assets/readme/banner.svg" width="100%" alt="Ship 42, captura en la torre. Reconstrucción 3D en un solo plano del vuelo 15 en Starbase Pad 2">
 
 <a href="https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest/download/Ship42-Pad2-refined.glb"><img src="docs/assets/readme/es/download.png" alt="Descargar GLB · 35.9 MB · CC BY 4.0" width="260"></a>
 <a href="https://x.com/AYJ1813835/status/2127681112331911260"><img src="docs/assets/readme/es/watch.png" alt="Ver el corto de 17 segundos en un solo plano" width="260"></a>

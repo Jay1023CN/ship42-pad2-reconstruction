@@ -1,6 +1,6 @@
 <div align="center">
 
-![Ship 42 타워 캐치. 스타십 15차 비행, Starbase Pad 2의 캐치를 원테이크로 재구성한 3D 작업](docs/assets/readme/ko/tower-catch-cover.png)
+<img src="docs/assets/readme/banner.svg" width="100%" alt="Ship 42 타워 캐치. 스타십 15차 비행, Starbase Pad 2의 캐치를 원테이크로 재구성한 3D 작업">
 
 <a href="https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest/download/Ship42-Pad2-refined.glb"><img src="docs/assets/readme/ko/download.png" alt="GLB 다운로드 · 35.9 MB · CC BY 4.0" width="260"></a>
 <a href="https://x.com/AYJ1813835/status/2127681112331911260"><img src="docs/assets/readme/ko/watch.png" alt="17초 원테이크 영상 보기" width="260"></a>
