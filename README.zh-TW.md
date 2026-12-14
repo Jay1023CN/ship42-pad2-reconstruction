@@ -1,6 +1,6 @@
 <div align="center">
 
-![Ship 42 塔臂接船。星艦第 15 次試飛在 Starbase Pad 2 的一鏡到底三維重建](docs/assets/readme/zh-TW/tower-catch-cover.png)
+<img src="docs/assets/readme/banner.svg" width="100%" alt="Ship 42 塔臂接船。星艦第 15 次試飛在 Starbase Pad 2 的一鏡到底三維重建">
 
 <a href="https://github.com/Jay1023CN/ship42-pad2-reconstruction/releases/latest/download/Ship42-Pad2-refined.glb"><img src="docs/assets/readme/zh-TW/download.png" alt="下載 GLB · 35.9 MB · CC BY 4.0" width="260"></a>
 <a href="https://x.com/AYJ1813835/status/2127681112331911260"><img src="docs/assets/readme/zh-TW/watch.png" alt="觀看 17 秒一鏡到底短片" width="260"></a>
